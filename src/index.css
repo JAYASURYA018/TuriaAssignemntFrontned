@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --primary: #6366f1;
+  --primary-dark: #4f46e5;
+  --primary-light: #818cf8;
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --glass: rgba(255, 255, 255, 0.15);
+  --text-dark: #0f172a;
+  --text-light: #64748b;
+}
+
+
+body {
+  @apply bg-[#c7c7ff];
+}
+
+
+* {
+  @apply transition-all duration-200;
+}
+
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
